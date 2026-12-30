@@ -1,0 +1,14 @@
+{
+  "name": "guide-hours-system-synthetic-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "示例记忆馆讲解员学时学分统计系统（完全虚构合成演示）",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node tests/test-engine.js && node tests/test-modules.js && node tests/test-render.js && node tests/test-server.js"
+  }
+}
